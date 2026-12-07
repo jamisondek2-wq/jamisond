@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metronome</title>
+    <link rel="stylesheet" href="metronome.css">
+</head>
+<body>
+    <h1 class="main-title">Jamison's Metronome</h1>
+    <div class="metronome-container">
+        <!-- Main clickable BPM circle (Start/Stop Toggle) -->
+        <div id="bpm-circle" class="bpm-circle" onclick="toggleMetronome()">
+            <span id="bpm-display">120</span>
+            <span class="bpm-label">BPM</span>
+        </div>
+
+        <!-- Controls row: Minus button, Enter # box, Plus button -->
+        <div class="controls-row">
+            <button class="circle-btn" onclick="changeBpm(-1)">-</button>
+            <input type="number" id="bpm-input" placeholder="Enter #" min="10" max="300">
+            <button class="circle-btn" onclick="changeBpm(1)">+</button>
+        </div>
+
+        <!-- 5 Most Recent BPMs section -->
+        <div class="recent-section">
+            <h3>Recent</h3>
+            <ol id="recent-list">
+                <!-- Recent clickable BPM items will be added here by JavaScript -->
+            </ol>
+        </div>
+    </div>
+
+    <script src="metronome.js"></script>
+</body>
+</html>
