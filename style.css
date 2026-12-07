@@ -1,0 +1,136 @@
+body {
+    font-family: Impact;
+    display: flex;
+    flex-direction: column; /* Stacks the title above the container */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #db9546;
+}
+
+/* Title Section */
+.main-title {
+    font-size: 50px;
+    font-weight: bold;
+    color: #671c1c;
+    margin: 0 0 20px 0;
+    letter-spacing: 2px;
+}
+
+.metronome-container {
+    width: 300px;
+    padding: 30px 20px;
+    border: 3px solid #222;
+    border-radius: 15px;
+    background-color: #b33f10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Big Center Circle */
+.bpm-circle {
+    background-color: #f5dcbf;
+    width: 180px;
+    height: 180px;
+    border: 3px solid #222;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    margin-bottom: 25px;
+    transition: background-color 0.2s, transform 0.05s;
+}
+
+.bpm-circle:active {
+    transform: scale(0.97);
+}
+
+/* Visual indicator when the metronome is running */
+.bpm-circle.playing {
+    background-color: #f5dcbf;
+    border-color: #d83627;
+}
+
+#bpm-display {
+    font-size: 48px;
+    font-weight: bold;
+    color: #222;
+}
+
+.bpm-label {
+    font-size: 18px;
+    letter-spacing: 3px;
+    color: #555;
+    margin-top: 5px;
+}
+
+/* Controls Row (-, Enter #, +) */
+.controls-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.circle-btn {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #222;
+    border-radius: 50%;
+    background-color: #f5dcbf;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.circle-btn:hover {
+    background-color: #f5dcbf;
+}
+
+#bpm-input {
+    width: 120px;
+    height: 40px;
+    border: 2px solid #222;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 18px;
+    background-color: #f5dcbf;
+}
+
+/* Recent BPMs List */
+.recent-section {
+    width: 100%;
+    text-align: left;
+}
+
+.recent-section h3 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    border-bottom: 2px solid #222;
+    padding-bottom: 5px;
+}
+
+#recent-list {
+    padding-left: 25px;
+    margin: 0;
+}
+
+#recent-list li {
+    font-size: 18px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    color: #f5dcbf;
+    text-decoration: underline;
+}
+
+#recent-list li:hover {
+    color: #1a5276;
+}
+
